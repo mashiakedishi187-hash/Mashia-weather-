@@ -1,0 +1,1 @@
+{"name":"Mashia Weather","short_name":"Mashia Weather","start_url":"./","display":"standalone","background_color":"#091725","theme_color":"#10243a","description":"A simple weather app with current conditions and a 7-day forecast.","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
